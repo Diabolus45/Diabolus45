@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Aditya Patil
 
-<!--
-**Diabolus45/Diabolus45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder and CEO of SquadHunt | Founder of AstraKore**
 
-Here are some ideas to get you started:
+SquadHunt is an Indian esports and gaming platform that helps players find squads that stay together. Live on web and Android at [squadhunt.com](https://squadhunt.com).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AstraKore: Sovereign intelligence systems. Built in India.
+
+- SquadHunt: https://squadhunt.com
+- SquadHunt on LinkedIn: https://www.linkedin.com/company/thesquadhunt
+- LinkedIn: https://www.linkedin.com/in/diabolus45
+- Peerlist: https://peerlist.io/diabolus
+- X: https://x.com/diabolus_05
